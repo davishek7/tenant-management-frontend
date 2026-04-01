@@ -1,0 +1,37 @@
+.entity-cover {
+  height: 80px;
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 36px;
+}
+
+.add-entity-card {
+  border: 2px dashed #0d6efd;
+  border-radius: 0.75rem;
+  height: 100%;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #0d6efd;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  background: #f8f9fa;
+}
+
+.add-entity-card i {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.add-entity-card:hover {
+  background: #80aae9;
+  color: #fff;
+  transform: translateY(-4px);
+  box-shadow: 0 0.5rem 1rem rgba(13,110,253,0.3);
+}
